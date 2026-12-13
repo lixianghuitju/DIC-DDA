@@ -1,8 +1,8 @@
-# DIC-DDA: Learned Distributed Image Compression via Dual Domain Alignment
+# DIC-DDA: Learned Asymmetric Distributed Image Compression via Dual Domain Alignment
 
-[Huanjing Yue, Xianghui Li, Gaosheng Liu, Mengyuan Sun, Xin Liu, Jingyu Yang](https://github.com/lixianghuitju)
+Huanjing Yue, Xianghui Li, Mengyuan Sun, Gaosheng Liu, Xin Liu, Jingyu Yang
 
-Official implementation of **DIC-DDA**, an end-to-end learned distributed stereo image compression method. The paper is submitted to *IEEE Transactions on Image Processing*.
+Official implementation of **DIC-DDA**, an end-to-end learned distributed stereo image compression method, published in *IEEE Transactions on Image Processing*, Vol. 35, pp. 3822–3834, 2026. [Paper](https://doi.org/10.1109/TIP.2026.3680017)
 
 <p align="center">
   <img src="assets/fig2_framework.png" alt="DIC-DDA framework" width="95%">
@@ -11,7 +11,7 @@ Official implementation of **DIC-DDA**, an end-to-end learned distributed stereo
 
 ## Method Highlights
 
-DIC-DDA explores the correlations between the two views of a stereo image pair and compresses them in a distributed manner. It introduces a **dual-domain alignment** strategy (degraded domain + fused domain) together with a **selective enhancement** module, achieving an average **24% BD-rate reduction** over VVC-intra on the KITTI Stereo dataset.
+DIC-DDA explores the correlations between the two views of a stereo image pair and compresses them in a distributed manner. It introduces a **dual-domain alignment** strategy (degraded domain + fused domain) together with a **selective enhancement** module, outperforming the second-best method by **16% in terms of average BD-rate reduction** on the KITTI Stereo dataset.
 
 <p align="center">
   <img src="assets/fig1_alignment.png" alt="Dual-domain alignment" width="80%">
@@ -142,12 +142,14 @@ export WANDB_API_KEY="your-own-key"
 If you use this code, please cite:
 
 ```bibtex
-@article{yue2025dicdda,
-  title   = {DIC-DDA: Learned Distributed Image Compression via Dual Domain Alignment},
-  author  = {Yue, Huanjing and Li, Xianghui and Liu, Gaosheng and Sun, Mengyuan and Liu, Xin and Yang, Jingyu},
+@article{yue2026dicdda,
+  title   = {DIC-DDA: Learned Asymmetric Distributed Image Compression via Dual Domain Alignment},
+  author  = {Yue, Huanjing and Li, Xianghui and Sun, Mengyuan and Liu, Gaosheng and Liu, Xin and Yang, Jingyu},
   journal = {IEEE Transactions on Image Processing},
-  year    = {2025},
-  note    = {Submitted}
+  volume  = {35},
+  pages   = {3822--3834},
+  year    = {2026},
+  doi     = {10.1109/TIP.2026.3680017}
 }
 ```
 
