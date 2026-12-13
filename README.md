@@ -28,7 +28,7 @@ DIC-DDA explores the correlations between the two views of a stereo image pair a
 <p align="center">
   <img src="assets/fig4_visual_cityscapes.png" alt="Visual comparison on Resized Cityscapes" width="95%">
 </p>
-<p align="center"><i>Visual comparison on Resized Cityscapes (zoomed into the highlighted regions).</i></p>
+<p align="center"><i>Visual comparison on Resized Cityscapes (zoomed into the highlighted regions). The colored stripes overlaid on the "Original GT" column are offset maps — following the flow-visualization convention, color encodes the offset direction.</i></p>
 
 <p align="center">
   <img src="assets/fig5_visual_kitti.png" alt="Visual comparison on Resized KITTI Stereo" width="95%">
