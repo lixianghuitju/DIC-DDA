@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+build/
+dist/
+.eggs/
+
+# Datasets and images (never commit large data)
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tif
+*.tiff
+# Exception: README figures must be committed
+!assets/*.png
+datasets/data_scene_flow*/
+datasets/data_stereo_flow*/
+Kodak24/
+
+# Model weights and logs
+*.pth
+*.pth.tar
+*.pt
+*.ckpt
+checkpoint*
+output/
+output_*/
+runs/
+wandb/
+
+# Results
+*.json
+!datasets/data_paths/*.txt
+
+# Compiled CUDA / C++ extension artifacts
+*.so
+*.o
+*.cu.o
+*.cpp.o
+*.dylib
+*.dll
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Virtual environments
+venv/
+env/
+.venv/
+conda-env/

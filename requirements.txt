@@ -1,0 +1,24 @@
+# Core
+torch>=1.10
+torchvision>=0.11
+compressai>=1.1.0
+numpy
+einops
+pytorch-msssim
+timm
+matplotlib
+Pillow
+opencv-python
+scipy
+
+# Training utilities
+wandb
+
+# NOTE:
+# - Install compressai from PyPI or source; the code uses compressai.zoo,
+#   entropy_models, layers, ans and ops APIs.
+# - Swin's fused window process and the DCNv2 operator are OPTIONAL CUDA
+#   extensions. The code falls back gracefully if they are not compiled.
+#   See README.md -> "Optional CUDA extensions".
+# - A CUDA-capable PyTorch build is required to actually train; CPU import
+#   works but training is impractical.

@@ -1,0 +1,1 @@
+"""DIC-DDA model implementation."""
