@@ -14,24 +14,29 @@ Official implementation of **DIC-DDA**, an end-to-end learned distributed stereo
 DIC-DDA explores the correlations between the two views of a stereo image pair and compresses them in a distributed manner. It introduces a **dual-domain alignment** strategy (degraded domain + fused domain) together with a **selective enhancement** module, achieving an average **24% BD-rate reduction** over VVC-intra on the KITTI Stereo dataset.
 
 <p align="center">
-  <img src="assets/fig1_alignment.png" alt="Dual-domain alignment" width="75%">
+  <img src="assets/fig1_alignment.png" alt="Dual-domain alignment" width="80%">
 </p>
 <p align="center"><i>Comparison between the proposed dual-domain alignment and existing alignment schemes.</i></p>
 
 <p align="center">
-  <img src="assets/fig3_rd_curves.png" alt="Rate-distortion curves" width="95%">
+  <img src="assets/fig3_se_visualization.png" alt="Selective enhancement visualization" width="95%">
+</p>
+<p align="center"><i>Feature maps before and after the selective enhancement (SE) module, together with the learned SE mask.</i></p>
+
+<p align="center">
+  <img src="assets/fig4_rd_curves.png" alt="Rate-distortion curves" width="95%">
 </p>
 <p align="center"><i>Rate–distortion performance on KITTI Stereo, Resized Cityscapes, and Resized KITTI Stereo.</i></p>
 
 ## Visual Results
 
 <p align="center">
-  <img src="assets/fig4_visual_cityscapes.png" alt="Visual comparison on Resized Cityscapes" width="95%">
+  <img src="assets/fig5_visual_cityscapes.png" alt="Visual comparison on Resized Cityscapes" width="95%">
 </p>
-<p align="center"><i>Visual comparison on Resized Cityscapes (zoomed into the highlighted regions). The colored stripes overlaid on the "Original GT" column are offset maps — following the flow-visualization convention, color encodes the offset direction.</i></p>
+<p align="center"><i>Visual comparison on Resized Cityscapes (zoomed into the highlighted regions).</i></p>
 
 <p align="center">
-  <img src="assets/fig5_visual_kitti.png" alt="Visual comparison on Resized KITTI Stereo" width="95%">
+  <img src="assets/fig6_visual_kitti.png" alt="Visual comparison on Resized KITTI Stereo" width="95%">
 </p>
 <p align="center"><i>Visual comparison on Resized KITTI Stereo (zoomed into the highlighted regions).</i></p>
 
